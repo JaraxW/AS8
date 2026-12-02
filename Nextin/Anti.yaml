@@ -1,0 +1,586 @@
+# 名称：Nextin_Seven1_fallback_Rule-Set_Overwrite
+# 参考：Seven1_fallback_Rule-Set_Clashmi_Overwrite (V2026.10.14)
+# 适用：iOS Nextin -> 设置 -> 分流规则覆写（YAML 订阅模板模式）
+# 说明：已隐藏“区域-故转”“区域-自动”和“国内直连”策略组，日常在服务组或“一键代理”中选择即可。
+
+x-nextin:
+  version: 1
+  mode: subscription-template
+
+proxies: []
+
+proxy-groups:
+  # ══ 服务组 ══
+  - name: 一键代理
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Rocket.png
+    proxies: [香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: AI
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Ai.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: YouTube
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/YouTube.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: Google
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Google.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: GitHub
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/GitHub.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  # - name: Microsoft
+  #   type: select
+  #   icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Microsoft.png
+  #   proxies: [国内直连, 一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动]
+
+  - name: Apple
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Apple.png
+    proxies: [国内直连, 一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动]
+
+  - name: Steam
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Steam.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: X
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/X.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: Telegram
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Telegram.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  # - name: Netflix
+  #   type: select
+  #   icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Netflix.png
+  #   proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: Spotify
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Spotify.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  # - name: PayPal
+  #   type: select
+  #   icon: https://github.com/Seven1echo/Yaml/raw/main/icons/PayPal.png
+  #   proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: Speedtest
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/Speedtest.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: 漏网之鱼
+    type: select
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/MATCH.png
+    proxies: [一键代理, 香港-故转, 台湾-故转, 日本-故转, 新加坡-故转, 韩国-故转, 美国-故转, 欧洲-故转, 香港-自动, 台湾-自动, 日本-自动, 新加坡-自动, 韩国-自动, 美国-自动, 欧洲-自动, 香港-手动, 台湾-手动, 日本-手动, 新加坡-手动, 韩国-手动, 美国-手动, 欧洲-手动, 其他-手动, 国内直连]
+
+  - name: 国内直连
+    type: select
+    hidden: true
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/China.png
+    proxies: [DIRECT]
+
+  # ══ 故转组 ══
+  - name: 香港-故转
+    type: fallback
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/HK.png
+    proxies: [香港-手动, 香港-自动]
+
+  - name: 台湾-故转
+    type: fallback
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/TW.png
+    proxies: [台湾-手动, 台湾-自动]
+
+  - name: 日本-故转
+    type: fallback
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/JP.png
+    proxies: [日本-手动, 日本-自动]
+
+  - name: 新加坡-故转
+    type: fallback
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/SG.png
+    proxies: [新加坡-手动, 新加坡-自动]
+
+  - name: 韩国-故转
+    type: fallback
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/KR.png
+    proxies: [韩国-手动, 韩国-自动]
+
+  - name: 美国-故转
+    type: fallback
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/US.png
+    proxies: [美国-手动, 美国-自动]
+
+  - name: 欧洲-故转
+    type: fallback
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/EU.png
+    proxies: [欧洲-手动, 欧洲-自动]
+
+  # ══ 手动组 ══
+  - name: 香港-手动
+    type: select
+    empty-fallback: REJECT
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(香港|(?<![a-zA-Z])(hk|hkg)(?![a-zA-Z])|hongkong|hong kong|🇭🇰)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/HK.png
+
+  - name: 台湾-手动
+    type: select
+    empty-fallback: REJECT
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(台湾|(?<![a-zA-Z])(tw|tpe|khh|tsa)(?![a-zA-Z])|taiwan|taipei|🇹🇼)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/TW.png
+
+  - name: 日本-手动
+    type: select
+    empty-fallback: REJECT
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(日本|(?<![a-zA-Z])(jp|nrt|hnd|kix|cts|fuk)(?![a-zA-Z])|japan|tokyo|🇯🇵)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/JP.png
+
+  - name: 新加坡-手动
+    type: select
+    empty-fallback: REJECT
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(新加坡|(?<![a-zA-Z])(sg|sin|xsp)(?![a-zA-Z])|singapore|🇸🇬)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/SG.png
+
+  - name: 韩国-手动
+    type: select
+    empty-fallback: REJECT
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(韩国|(?<![a-zA-Z])(kr|icn|gmp|pus)(?![a-zA-Z])|korea|seoul|🇰🇷)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/KR.png
+
+  - name: 美国-手动
+    type: select
+    empty-fallback: REJECT
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(美国|(?<![a-zA-Z])(us|usa|lax|sfo|jfk|sjc)(?![a-zA-Z])|america|united states|🇺🇸)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/US.png
+
+  - name: 欧洲-手动
+    type: select
+    empty-fallback: REJECT
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(奥地利|奥地利共和国|比利时|保加利亚|克罗地亚|塞浦路斯|捷克|丹麦|爱沙尼亚|芬兰|法国|德国|希腊|匈牙利|爱尔兰|意大利|拉脱维亚|立陶宛|卢森堡|荷兰|波兰|葡萄牙|罗马尼亚|斯洛伐克|斯洛文尼亚|西班牙|瑞典|英国|🇧🇪|🇨🇿|🇩🇰|🇫🇮|🇫🇷|🇩🇪|🇮🇪|🇮🇹|🇱🇹|🇱🇺|🇳🇱|🇵🇱|🇸🇪|🇬🇧|CDG|FRA|AMS|MAD|BCN|FCO|MUC|BRU)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/EU.png
+
+  - name: 其他-手动
+    type: select
+    empty-fallback: REJECT
+    include-all-proxies: true
+    filter: "^(?!.*(DIRECT|香港|台湾|日本|新加坡|韩国|美国|奥地利|奥地利共和国|比利时|保加利亚|克罗地亚|塞浦路斯|捷克|丹麦|爱沙尼亚|芬兰|法国|德国|希腊|匈牙利|爱尔兰|意大利|拉脱维亚|立陶宛|卢森堡|荷兰|波兰|葡萄牙|罗马尼亚|斯洛伐克|斯洛文尼亚|西班牙|瑞典|英国|🇭🇰|🇹🇼|🇸🇬|🇯🇵|🇰🇷|🇺🇸|🇬🇧|HK|TW|SG|JP|KR|US|GB|CDG|FRA|AMS|MAD|BCN|FCO|MUC|BRU|HKG|TPE|TSA|KHH|SIN|XSP|NRT|HND|KIX|CTS|FUK|JFK|LAX|ORD|ATL|DFW|SFO|MIA|SEA|IAD|LHR|LGW)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/OT.png
+
+  # ══ 自动组 ══
+  - name: 香港-自动
+    type: url-test
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    tolerance: 50
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(香港|(?<![a-zA-Z])(hk|hkg)(?![a-zA-Z])|hongkong|hong kong|🇭🇰)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/HK.png
+
+  - name: 台湾-自动
+    type: url-test
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    tolerance: 50
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(台湾|(?<![a-zA-Z])(tw|tpe|khh|tsa)(?![a-zA-Z])|taiwan|taipei|🇹🇼)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/TW.png
+
+  - name: 日本-自动
+    type: url-test
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    tolerance: 50
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(日本|(?<![a-zA-Z])(jp|nrt|hnd|kix|cts|fuk)(?![a-zA-Z])|japan|tokyo|🇯🇵)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/JP.png
+
+  - name: 新加坡-自动
+    type: url-test
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    tolerance: 50
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(新加坡|(?<![a-zA-Z])(sg|sin|xsp)(?![a-zA-Z])|singapore|🇸🇬)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/SG.png
+
+  - name: 韩国-自动
+    type: url-test
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    tolerance: 50
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(韩国|(?<![a-zA-Z])(kr|icn|gmp|pus)(?![a-zA-Z])|korea|seoul|🇰🇷)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/KR.png
+
+  - name: 美国-自动
+    type: url-test
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    tolerance: 50
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(美国|(?<![a-zA-Z])(us|usa|lax|sfo|jfk|sjc)(?![a-zA-Z])|america|united states|🇺🇸)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/US.png
+
+  - name: 欧洲-自动
+    type: url-test
+    empty-fallback: REJECT
+    interval: 300
+    lazy: false
+    timeout: 3000
+    max-failed-times: 2
+    hidden: true
+    url: "https://www.gstatic.com/generate_204"
+    tolerance: 50
+    include-all-proxies: true
+    filter: "(?i)^(?=.*(奥地利|奥地利共和国|比利时|保加利亚|克罗地亚|塞浦路斯|捷克|丹麦|爱沙尼亚|芬兰|法国|德国|希腊|匈牙利|爱尔兰|意大利|拉脱维亚|立陶宛|卢森堡|荷兰|波兰|葡萄牙|罗马尼亚|斯洛伐克|斯洛文尼亚|西班牙|瑞典|英国|🇧🇪|🇨🇿|🇩🇰|🇫🇮|🇫🇷|🇩🇪|🇮🇪|🇮🇹|🇱🇹|🇱🇺|🇳🇱|🇵🇱|🇸🇪|🇬🇧|CDG|FRA|AMS|MAD|BCN|FCO|MUC|BRU)).*$"
+    exclude-filter: "(?i)(到期|过期|剩余|网址|官网|邮箱|订阅|套餐|流量|说明|重置|Traffic|Expire|Reset)"
+    icon: https://github.com/Seven1echo/Yaml/raw/main/icons/EU.png
+
+rules:
+  - AND,((RULE-SET,cn!_domain),(DST-PORT,443),(NETWORK,UDP)),REJECT
+  - RULE-SET,private_domain,国内直连
+  - RULE-SET,private_ip,国内直连,no-resolve
+  - RULE-SET,games@cn_domain,国内直连
+  - RULE-SET,ai-!cn_domain,AI
+  - RULE-SET,youtube_domain,YouTube
+  - RULE-SET,google_domain,Google
+  - RULE-SET,github_domain,GitHub
+  # - RULE-SET,microsoft_domain,Microsoft
+  - RULE-SET,apple_domain,Apple
+  - RULE-SET,steam_domain,Steam
+  - RULE-SET,x_domain,X
+  - RULE-SET,telegram_domain,Telegram
+  # - RULE-SET,netflix_domain,Netflix
+  - RULE-SET,spotify_domain,Spotify
+  # - RULE-SET,paypal_domain,PayPal
+  - RULE-SET,speedtest_domain,Speedtest
+  - RULE-SET,cn!_domain,一键代理
+  - RULE-SET,google_ip,Google,no-resolve
+  - RULE-SET,telegram_ip,Telegram,no-resolve
+  # - RULE-SET,netflix_ip,Netflix,no-resolve
+  - RULE-SET,cn_domain,国内直连
+  - RULE-SET,add_cn_domain,国内直连
+  - RULE-SET,bps_cn_ip,国内直连,no-resolve
+  - MATCH,漏网之鱼
+
+rule-providers:
+  # ══ 域名规则 ══
+  private_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/private_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"
+
+  games@cn_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/games_cn_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.mrs"
+
+  ai-!cn_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/ai_not_cn_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs"
+
+  youtube_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/youtube_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs"
+
+  google_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/google_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs"
+
+  github_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/github_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"
+
+  # microsoft_domain:
+  #   type: http
+  #   behavior: domain
+  #   format: mrs
+  #   interval: 86400
+  #   proxy: 一键代理
+  #   path: ./ruleset/microsoft_domain.mrs
+  #   url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs"
+
+  apple_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/apple_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs"
+
+  steam_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/steam_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.mrs"
+
+  x_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/x_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.mrs"
+
+  telegram_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/telegram_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"
+
+  # netflix_domain:
+  #   type: http
+  #   behavior: domain
+  #   format: mrs
+  #   interval: 86400
+  #   proxy: 一键代理
+  #   path: ./ruleset/netflix_domain.mrs
+  #   url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs"
+
+  spotify_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/spotify_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs"
+
+  # paypal_domain:
+  #   type: http
+  #   behavior: domain
+  #   format: mrs
+  #   interval: 86400
+  #   proxy: 一键代理
+  #   path: ./ruleset/paypal_domain.mrs
+  #   url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.mrs"
+
+  speedtest_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/speedtest_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-speedtest.mrs"
+
+  cn!_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/cn_not_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.mrs"
+
+  cn_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/cn_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"
+
+  add_cn_domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/add_cn_domain.mrs
+    url: "https://raw.githubusercontent.com/Seven1echo/Yaml/refs/heads/main/rules/Seven1_Direct_Domain.mrs"
+
+  # ══ IP 规则 ══
+  private_ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/private_ip.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs"
+
+  google_ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/google_ip.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs"
+
+  telegram_ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/telegram_ip.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"
+
+  # netflix_ip:
+  #   type: http
+  #   behavior: ipcidr
+  #   format: mrs
+  #   interval: 86400
+  #   proxy: 一键代理
+  #   path: ./ruleset/netflix_ip.mrs
+  #   url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs"
+
+  bps_cn_ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    proxy: 一键代理
+    path: ./ruleset/bps_cn_ip.mrs
+    url: "https://raw.githubusercontent.com/Seven1echo/Yaml/refs/heads/main/rules/Seven1_Bypass_China.mrs"
